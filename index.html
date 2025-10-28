@@ -1,0 +1,92 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AnimeNaik – Explore & Download Anime</title>
+
+  <meta name="description" content="AnimeNaik is a free anime website that helps you explore and download information about your favorite anime videos — popular, trending, and upcoming titles updated daily.">
+  <meta name="keywords" content="AnimeNaik, anime, watch anime, trending anime, upcoming anime">
+  <meta property="og:title" content="AnimeNaik – Explore & Download Anime">
+  <meta property="og:description" content="Discover popular, trending and upcoming anime on AnimeNaik. Updated daily.">
+  <meta property="og:type" content="website">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="loader">
+    <div class="katana"></div>
+  </div>
+
+  <header>
+    <h1 class="logo">🗡️ AnimeNaik</h1>
+    <nav>
+      <a href="#popular">Home</a>
+      <a href="#trending">Trending</a>
+      <a href="#upcoming">Upcoming</a>
+      <a href="#search">Search</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="popular">
+      <h2>Popular Anime</h2>
+      <div class="anime-grid" id="popular-list"></div>
+    </section>
+
+    <section id="trending">
+      <h2>Trending Anime</h2>
+      <div class="anime-grid" id="trending-list"></div>
+    </section>
+
+    <section id="upcoming">
+      <h2>Upcoming Anime</h2>
+      <div class="anime-grid" id="upcoming-list"></div>
+    </section>
+
+    <section id="search">
+      <h2>Search Anime</h2>
+      <input type="text" id="searchInput" placeholder="Type anime name..." />
+      <div class="anime-grid" id="searchResults"></div>
+    </section>
+
+    <!-- 🧩 About Section -->
+    <section id="about">
+      <h2>About AnimeNaik</h2>
+      <p>
+        Welcome to <strong>AnimeNaik</strong> — your go-to hub for exploring, discovering, and keeping up with all your favorite Japanese anime.  
+        Whether you’re into trending hits or upcoming releases, AnimeNaik keeps everything in one simple and stylish place.  
+        We use live APIs to keep anime data updated, so you’ll always see what’s new as soon as it drops.
+      </p>
+    </section>
+
+    <!-- ✉️ Contact Section -->
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <p>Have feedback, suggestions, or partnership ideas? Get in touch below!</p>
+      <form id="contactForm">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Your Message..." rows="5" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+      <div id="popup" class="popup">
+        <div class="popup-content">
+          <h3>✅ Message Sent!</h3>
+          <p>Thanks for reaching out — I’ll get back to you soon!</p>
+          <button id="closePopup">OK</button>
+        </div>
+      </div>
+      
+    </section>
+  </main>
+
+  <footer>
+    © 2025 AnimeNaik | All rights reserved.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
